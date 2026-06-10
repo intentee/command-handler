@@ -21,10 +21,8 @@ pub struct ShutdownSignals {
 }
 
 impl ShutdownSignals {
-    pub async fn wait(self) -> Result<()> {
+    pub async fn wait(self) {
         self.platform_shutdown_signals.wait().await;
-
-        Ok(())
     }
 }
 
@@ -62,7 +60,7 @@ mod tests {
 
         raise(UnixSignal::SIGTERM).unwrap();
 
-        shutdown_signals.wait().await.unwrap();
+        shutdown_signals.wait().await;
     }
 
     #[tokio::test]
