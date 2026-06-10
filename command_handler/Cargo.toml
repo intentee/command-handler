@@ -1,0 +1,21 @@
+[package]
+name = "command_handler"
+description = "Async command handler trait, shutdown-signal listeners, and CLI value parsers."
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+log = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+
+[target.'cfg(unix)'.dev-dependencies]
+nix = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,9 @@
+name: setup nextest
+description: Install a pinned cargo-nextest.
+runs:
+  using: composite
+  steps:
+    - name: install cargo-nextest
+      uses: taiki-e/install-action@v2
+      with:
+        tool: cargo-nextest@0.9.137

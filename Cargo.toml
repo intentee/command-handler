@@ -1,0 +1,21 @@
+[workspace]
+resolver = "3"
+members = ["command_handler"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "Apache-2.0"
+repository = "https://github.com/intentee/command-handler"
+
+[workspace.dependencies]
+anyhow = "1.0"
+async-trait = "0.1"
+log = "0.4.27"
+nix = { version = "0.30", features = ["signal"] }
+tokio = { version = "1.45", features = ["macros", "rt", "signal"] }
+tokio-util = "0.7"
+
+[workspace.lints.clippy]
+ignored_unit_patterns = "deny"
+must_use_candidate = "deny"

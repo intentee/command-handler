@@ -1,0 +1,12 @@
+{
+  "name": "command-handler",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/intentee/command-handler.git"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@intentee/rust-coverage-check": "0.3.1"
+  }
+}
